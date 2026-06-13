@@ -286,8 +286,8 @@ const teamMembers = [
     img: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=600&q=80',
   },
   {
-    nameEn: 'Bikash Poudel',
-    nameNe: 'विकाश पौडेल',
+    nameEn: 'Mahesh Dulal',
+    nameNe: 'महेश दुलाल',
     roleEn: 'Head of Restoration',
     roleNe: 'पुनर्स्थापना प्रमुख',
     bioEn: 'Bikash specialises in breathing new life into heirloom pieces, preserving the soul of antique furniture for future generations.',
